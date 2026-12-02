@@ -67,6 +67,7 @@ blockquote{margin:36px 0 0;font-size:clamp(20px,2vw,24px);font-weight:300;line-h
 .cta:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.cta{transition:none}}
 footer{border-top:1px solid var(--rule);padding:36px 0 48px;font-size:13px;color:var(--mute)}
+footer .fmob{display:none}@media(max-width:760px){footer .fmob{display:inline}footer .fsep{display:none}}
 footer p{max-width:none;margin:0 0 6px}
 .fgrid{display:grid;grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr);gap:0 clamp(24px,5vw,72px);align-items:center}
 .flogo{height:80px;width:auto;display:block}
@@ -320,7 +321,7 @@ section.joined{border-top:0}
 <div class="fbar" aria-hidden="true"></div>
 <div class="finfo">
 <p class="faddr" data-en="© 2026 Ingénieurs Créatifs · SAS with share capital of €30,000">© 2026 Ingénieurs Créatifs · SAS au capital de 30 000 €</p>
-<p data-en="Montpellier Trade and Companies Register (RCS) no. 788 968 659&lt;br/&gt;Registered office: 12B rue Joseph Perrier, 34110 Frontignan - France&lt;br/&gt;Publication director: Régis Mortier · Hosting: OVH">RCS Montpellier 788 968 659<br/>Siège : 12B rue Joseph Perrier, 34110 Frontignan - France<br/>Directeur de la publication : Régis Mortier · Hébergement : OVH</p>
+<p data-en="Montpellier Trade and Companies Register (RCS) no. 788 968 659&lt;br/&gt;Registered office: 12B rue Joseph Perrier, 34110 Frontignan - France&lt;br/&gt;Publication director: Régis Mortier&lt;span class=&quot;fsep&quot;&gt; · &lt;/span&gt;&lt;br class=&quot;fmob&quot;&gt;Hosting: OVH">RCS Montpellier 788 968 659<br/>Siège : 12B rue Joseph Perrier, 34110 Frontignan - France<br/>Directeur de la publication : Régis Mortier<span class="fsep"> · </span><br class="fmob">Hébergement : OVH</p>
 <p data-en="MyEOD and My agency are brands represented by the company.">MyEOD et My agency sont des marques représentées par la société.</p>
 </div>
 </div>
