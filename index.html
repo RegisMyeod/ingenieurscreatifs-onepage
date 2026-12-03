@@ -374,7 +374,7 @@ section.joined{border-top:0}
 </div>
 </header>
 <figure class="pause" aria-hidden="true"><img alt="" fetchpriority="high" width="2000" height="924" data-fallback="img/pause-eolien-brume-1000.webp"><noscript><img src="img/pause-eolien-brume-1000.webp" alt="" width="2000" height="924"></noscript></figure>
-<script>/* 1re photo tirée dès le chargement (LCP) ; liste = F[0] du script des pauses */(function(){var a=[1,2,3,4,5,6,7,8,10,11],n=a[Math.floor(Math.random()*a.length)],i=document.currentScript.previousElementSibling.querySelector("img");i.dataset.pick=n;i.src="img/pool/p"+(n<10?"0":"")+n+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?"-1800":"-1000")+".webp"})();</script>
+<script>/* 1re photo tirée dès le chargement (LCP) ; liste = F[0] du script des pauses */(function(){var a=[1,2,3,4,5,6,7,8,10,11],n=a[Math.floor(Math.random()*a.length)],i=document.currentScript.previousElementSibling.querySelector("img");i.dataset.pick=n;i.src="img/pool/p"+(n<10?"0":"")+n+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?"-1800":(innerWidth*Math.min(window.devicePixelRatio||1,2))>760?"-1000":"-700")+".webp"})();</script>
 <section id="manifeste">
 <div class="wrap row">
 <div class="label" data-en="Purpose">Raison d'être</div>
@@ -578,18 +578,18 @@ all.forEach(c=>{if(c.querySelector("img"))return;const s=all.find(o=>o!==c&&o.da
   var POOL=[46,47,49,50,51,52,53];
   var POS={46:'50% 50%',47:'50% 55%',48:'50% 50%',49:'50% 50%',50:'50% 40%',51:'50% 50%',52:'50% 50%',53:'50% 55%'};
   function sync(){ if(!done) return; if(mode==='video'&&visible){var p=v.play(); if(p&&p.catch)p.catch(function(){});} else v.pause(); }
-  function pick(){ var n; do{n=POOL[Math.floor(Math.random()*POOL.length)];}while(n===last); last=n; nextId=n; var pre=new Image(); pre.src='img/pool/p'+n+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?'-1800':'-1000')+'.webp'; }
+  function pick(){ var n; do{n=POOL[Math.floor(Math.random()*POOL.length)];}while(n===last); last=n; nextId=n; var pre=new Image(); pre.src='img/pool/p'+n+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?'-1800':(innerWidth*Math.min(window.devicePixelRatio||1,2))>760?'-1000':'-700')+'.webp'; }
   function rnd(){ try{var d=v.duration; if(d&&isFinite(d)) v.currentTime=Math.random()*Math.max(0,d-1);}catch(e){} }
   function fade(fn){ veil.classList.add('on'); setTimeout(function(){ fn(); requestAnimationFrame(function(){veil.classList.remove('on');}); },720); }
   function wait(){ clearTimeout(timer); timer=setTimeout(toggle,(10+Math.random()*5)*1000); }
   function toggle(){
-    if(mode==='video'){ fade(function(){ v.classList.remove('on'); mode='img'; im.style.objectPosition=POS[nextId]; im.src='img/pool/p'+nextId+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?'-1800':'-1000')+'.webp'; sync(); }); }
+    if(mode==='video'){ fade(function(){ v.classList.remove('on'); mode='img'; im.style.objectPosition=POS[nextId]; im.src='img/pool/p'+nextId+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?'-1800':(innerWidth*Math.min(window.devicePixelRatio||1,2))>760?'-1000':'-700')+'.webp'; sync(); }); }
     else { fade(function(){ rnd(); v.classList.add('on'); mode='video'; sync(); pick(); }); }
     wait();
   }
   function swap(){ if(done) return; done=true; pick(); fade(function(){ rnd(); v.classList.add('on'); mode='video'; sync(); }); wait(); }
   /* flèche : affiche une autre photo du dossier Onshore (utilisé par le bouton ajouté plus bas) */
-  fig.__next=function(){ pick(); fade(function(){ v.classList.remove('on'); mode='img'; im.style.objectPosition=POS[nextId]; im.src='img/pool/p'+nextId+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?'-1800':'-1000')+'.webp'; sync(); }); if(done) wait(); };
+  fig.__next=function(){ pick(); fade(function(){ v.classList.remove('on'); mode='img'; im.style.objectPosition=POS[nextId]; im.src='img/pool/p'+nextId+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?'-1800':(innerWidth*Math.min(window.devicePixelRatio||1,2))>760?'-1000':'-700')+'.webp'; sync(); }); if(done) wait(); };
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){visible=es[0].isIntersecting;sync();},{threshold:0.1}).observe(fig);
   } else { visible=true; }
@@ -614,7 +614,7 @@ all.forEach(c=>{if(c.querySelector("img"))return;const s=all.find(o=>o!==c&&o.da
   imgs.forEach(function(img,k){
     var pool=F[k]; if(!pool) return;
     var fallback=img.getAttribute('data-fallback')||img.getAttribute('src'); var cur=0;
-    function url(n){return 'img/pool/p'+(n<10?'0':'')+n+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?'-1800':'-1000')+'.webp';}
+    function url(n){return 'img/pool/p'+(n<10?'0':'')+n+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?'-1800':(innerWidth*Math.min(window.devicePixelRatio||1,2))>760?'-1000':'-700')+'.webp';}
     function show(n){cur=n; img.style.objectPosition=P[n]||'50% 50%'; img.style.objectFit=C[n]?'contain':''; img.style.backgroundColor=C[n]||''; img.src=url(n);}
     img.onerror=function(){img.onerror=null;img.style.objectPosition='50% 50%';img.src=fallback;};
     show(+img.dataset.pick||pool[Math.floor(Math.random()*pool.length)]);
