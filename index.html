@@ -7,6 +7,9 @@
 <meta content="light" name="color-scheme"/>
 <title>Ingénieurs Créatifs | Survey offshore, conseil et image industrielle</title>
 <link rel="canonical" href="https://ingenieurscreatifs.com/"/>
+<link rel="alternate" hreflang="fr" href="https://ingenieurscreatifs.com/"/>
+<link rel="alternate" hreflang="en" href="https://ingenieurscreatifs.com/en/"/>
+<link rel="alternate" hreflang="x-default" href="https://ingenieurscreatifs.com/"/>
 <meta name="robots" content="index,follow"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Ingénieurs Créatifs"/>
@@ -362,7 +365,8 @@ section.joined{border-top:0}
 <p class="lede" data-en="Master the frame in order to step outside it better.">Maîtriser le cadre pour mieux en sortir.</p>
 </div>
 </header>
-<figure class="pause" aria-hidden="true"><img src="img/pause-eolien-brume-1000.webp" alt="" fetchpriority="high" width="2000" height="924"></figure>
+<figure class="pause" aria-hidden="true"><img alt="" fetchpriority="high" width="2000" height="924" data-fallback="img/pause-eolien-brume-1000.webp"><noscript><img src="img/pause-eolien-brume-1000.webp" alt="" width="2000" height="924"></noscript></figure>
+<script>/* 1re photo tirée dès le chargement (LCP) ; liste = F[0] du script des pauses */(function(){var a=[1,2,3,4,5,6,7,8,10,11],n=a[Math.floor(Math.random()*a.length)],i=document.currentScript.previousElementSibling.querySelector("img");i.dataset.pick=n;i.src="img/pool/p"+(n<10?"0":"")+n+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?"-1800":"-1000")+".webp"})();</script>
 <section id="manifeste">
 <div class="wrap row">
 <div class="label" data-en="Purpose">Raison d'être</div>
@@ -498,7 +502,7 @@ section.joined{border-top:0}
 <div class="finfo">
 <p class="faddr" data-en="© 2026 Ingénieurs Créatifs · SAS with share capital of €30,000">© 2026 Ingénieurs Créatifs · SAS au capital de 30 000 €</p>
 <p data-en="Montpellier Trade and Companies Register (RCS) no. 788 968 659&lt;br/&gt;Registered office: 12B rue Joseph Perrier, 34110 Frontignan - France&lt;br/&gt;Publication director: Régis Mortier&lt;span class=&quot;fsep&quot;&gt; · &lt;/span&gt;&lt;br class=&quot;fmob&quot;&gt;Hosting: OVH">RCS Montpellier 788 968 659<br/>Siège : 12B rue Joseph Perrier, 34110 Frontignan - France<br/>Directeur de la publication : Régis Mortier<span class="fsep"> · </span><br class="fmob">Hébergement : OVH</p>
-<p data-en="MyEOD and My agency are brands represented by the company.">MyEOD et My agency sont des marques représentées par la société.</p>
+<p data-en="&lt;a href=&quot;https://myexpertondemand.com/?lang=en&quot;&gt;MyEOD&lt;/a&gt; and &lt;a href=&quot;https://myexpertondemand.com/my-agency/?lang=en&quot;&gt;My agency&lt;/a&gt; are brands represented by the company."><a href="https://myexpertondemand.com/">MyEOD</a> et <a href="https://myexpertondemand.com/my-agency/">My agency</a> sont des marques représentées par la société.</p>
 </div>
 </div>
 </footer>
@@ -519,14 +523,15 @@ function apply(l){
  burger.setAttribute("aria-label",burger.getAttribute("aria-expanded")==="true"?meta[l].close:meta[l].open);
  try{localStorage.setItem(KEY,l)}catch(e){}
 }
-document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>apply(b.dataset.lang)));
+const PAGE=document.documentElement.lang==="en"?"en":"fr";
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{const l=b.dataset.lang;if(l===PAGE)return;try{localStorage.setItem(KEY,l)}catch(e){}location.href=(l==="en"?"/en/":"/")+(/^#(fr|en)?$/.test(location.hash)?"":location.hash)}));
 function setOpen(o){burger.setAttribute("aria-expanded",String(o));panel.hidden=!o;burger.setAttribute("aria-label",o?meta[cur].close:meta[cur].open)}
 burger.addEventListener("click",()=>setOpen(burger.getAttribute("aria-expanded")!=="true"));
 panel.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>setOpen(false)));
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden){setOpen(false);burger.focus()}});
 let saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
 const h=location.hash.replace("#","");
-apply(h==="en"?"en":h==="fr"?"fr":(saved||"fr"));
+if(PAGE==="fr"&&h==="en")location.replace("/en/");else apply(PAGE);
 }
 </script>
 <script>
@@ -600,11 +605,11 @@ all.forEach(c=>{if(c.querySelector("img"))return;const s=all.find(o=>o!==c&&o.da
   function labels(){ var en=document.documentElement.lang==='en'; btns.forEach(function(b){b.setAttribute('aria-label',en?'Another photo':'Autre photo');}); }
   imgs.forEach(function(img,k){
     var pool=F[k]; if(!pool) return;
-    var fallback=img.getAttribute('src'); var cur=0;
+    var fallback=img.getAttribute('data-fallback')||img.getAttribute('src'); var cur=0;
     function url(n){return 'img/pool/p'+(n<10?'0':'')+n+((innerWidth*Math.min(window.devicePixelRatio||1,2))>1100?'-1800':'-1000')+'.webp';}
     function show(n){cur=n; img.style.objectPosition=P[n]||'50% 50%'; img.style.objectFit=C[n]?'contain':''; img.style.backgroundColor=C[n]||''; img.src=url(n);}
     img.onerror=function(){img.onerror=null;img.style.objectPosition='50% 50%';img.src=fallback;};
-    show(pool[Math.floor(Math.random()*pool.length)]);
+    show(+img.dataset.pick||pool[Math.floor(Math.random()*pool.length)]);
     addBtn(img.parentNode,function(){
       var n; do{n=pool[Math.floor(Math.random()*pool.length)];}while(n===cur&&pool.length>1);
       var pre=new Image();
