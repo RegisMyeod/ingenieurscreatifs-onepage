@@ -305,6 +305,7 @@ footer p{max-width:none;margin:0 0 6px}
 .intro{padding-bottom:clamp(24px,3vw,40px)}
 
 .introp{font-size:clamp(22px,2.4vw,28px);font-weight:300;line-height:1.4;max-width:34ch;margin:0}
+.introp .sub{display:block;margin-top:10px;font-size:.58em;color:var(--mute);font-weight:300}
 .more-line{margin-top:22px;font-size:16px}
 .teamgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px}
 .teamgrid .slide{flex:none;border:1px solid var(--rule);margin:-1px 0 0 -1px;grid-column:var(--c);grid-row:var(--r) / span 3}
@@ -352,8 +353,7 @@ section.joined{border-top:0}
 #beluga p:not(.since){max-width:62ch}
 #beluga .soutien{font-size:15px;color:var(--mute);margin:0 0 18px}
 #beluga .vids{display:flex;gap:28px;flex-wrap:wrap}
-#beluga .pli,.ext .pli{font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}#beluga .pli:hover{border-bottom-color:var(--ink)}
-.ext{margin-top:44px}.ext h3{font-size:15px;font-weight:500;margin:0 0 8px}.ext p{margin:0;font-size:15px}.ext .prole{color:var(--mute);margin-left:8px}
+#beluga .pli{font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}#beluga .pli:hover{border-bottom-color:var(--ink)}
 .duo #myeod{border-top-color:var(--cy)}
 .duo #my-agency{border-top-color:var(--gr)}
 @media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
@@ -522,7 +522,7 @@ section.joined{border-top:0}
 <div class="wrap row">
 <div class="label">Innovation</div>
 <div>
-<p class="introp" data-en="Alongside its operational activities, I&amp;amp;C regularly joins new innovative projects.">Alongside its operational activities, I&amp;C regularly joins new innovative projects.</p>
+<p class="introp" data-en="Alongside its operational activities, I&amp;amp;C regularly joins new innovative projects. &lt;span class=&quot;sub&quot;&gt;(Some very serious, others a little less...)&lt;/span&gt;">Alongside its operational activities, I&amp;C regularly joins new innovative projects. <span class="sub">(Some very serious, others a little less...)</span></p>
 <div class="duo">
 <div class="col" id="myeod">
 <p class="since" data-en="Since 2023, MyEOD has been carried and incubated through I&amp;amp;C.">Since 2023, MyEOD has been carried and incubated through I&amp;C.</p>
@@ -556,8 +556,7 @@ section.joined{border-top:0}
 <h2 data-en="Our collaborators">Our collaborators</h2>
 </div>
 </div>
-<div class="wrap"><div class="teamgrid"><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Alizé Bode" height="800" loading="lazy" src="/img/team-ab.webp" width="640"/></div><h3>Alizé Bode</h3><span class="prole" data-en="Art direction, My agency">Art direction, My agency</span><div class="bio"></div></article><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Christelle Cantrainne" height="800" loading="lazy" src="/img/team-cc.webp" width="640"/></div><h3>Christelle Cantrainne</h3><span class="prole" data-en="Chief Administrative and Financial Officer">Chief Administrative and Financial Officer</span><div class="bio"><a aria-label="LinkedIn – Christelle Cantrainne" class="pli" href="https://www.linkedin.com/in/christelle-c-83245444/" rel="noopener" target="_blank">LinkedIn ↗</a></div></article><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Jean-Marie Alliez" height="800" loading="lazy" src="/img/team-jma.webp" width="640"/></div><h3>Jean-Marie Alliez</h3><span class="prole" data-en="Operations, MyEOD">Operations, MyEOD</span><div class="bio"><!-- LinkedIn à activer quand le profil sera complété : <a class="pli" href="https://www.linkedin.com/in/jean-marie-alliez-a601a7303/" target="_blank" rel="noopener" aria-label="LinkedIn – Jean-Marie Alliez">LinkedIn ↗</a> --></div></article><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Pascal Piquemal" height="800" loading="lazy" src="/img/team-pp.webp" width="640"/></div><h3>Pascal Piquemal</h3><span class="prole" data-en="CTO and DPO, MyEOD">CTO and DPO, MyEOD</span><div class="bio"><a class="pli" href="https://www.linkedin.com/in/pascal-piquemal-984824116/" target="_blank" rel="noopener" aria-label="LinkedIn – Pascal Piquemal">LinkedIn ↗</a></div></article><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Régis Mortier" height="800" loading="lazy" src="/img/team-rm.webp" width="640"/></div><h3>Régis Mortier</h3><span class="prole" data-en="Founder and President">Founder and President</span><div class="bio"><a aria-label="LinkedIn – Régis Mortier" class="pli" href="https://www.linkedin.com/in/regismortier/" rel="noopener" target="_blank">LinkedIn ↗</a></div></article></div></div>
-<div class="wrap ext"><h3 data-en="External collaborators">External collaborators</h3><p><strong>Frédéric Van Meer</strong> <span class="prole" data-en="Beluga E-foil, 2018–2023">Beluga E-foil, 2018–2023</span></p></div>
+<div class="wrap"><div class="teamgrid"><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Alizé Bode" height="800" loading="lazy" src="/img/team-ab.webp" width="640"/></div><h3>Alizé Bode</h3><span class="prole" data-en="Art direction, My agency">Art direction, My agency</span><div class="bio"></div></article><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Christelle Cantrainne" height="800" loading="lazy" src="/img/team-cc.webp" width="640"/></div><h3>Christelle Cantrainne</h3><span class="prole" data-en="Chief Administrative and Financial Officer">Chief Administrative and Financial Officer</span><div class="bio"><a aria-label="LinkedIn – Christelle Cantrainne" class="pli" href="https://www.linkedin.com/in/christelle-c-83245444/" rel="noopener" target="_blank">LinkedIn ↗</a></div></article><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Jean-Marie Alliez" height="800" loading="lazy" src="/img/team-jma.webp" width="640"/></div><h3>Jean-Marie Alliez</h3><span class="prole" data-en="Operations, MyEOD">Operations, MyEOD</span><div class="bio"><!-- LinkedIn à activer quand le profil sera complété : <a class="pli" href="https://www.linkedin.com/in/jean-marie-alliez-a601a7303/" target="_blank" rel="noopener" aria-label="LinkedIn – Jean-Marie Alliez">LinkedIn ↗</a> --></div></article><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Pascal Piquemal" height="800" loading="lazy" src="/img/team-pp.webp" width="640"/></div><h3>Pascal Piquemal</h3><span class="prole" data-en="CTO and DPO, MyEOD">CTO and DPO, MyEOD</span><div class="bio"><a class="pli" href="https://www.linkedin.com/in/pascal-piquemal-984824116/" target="_blank" rel="noopener" aria-label="LinkedIn – Pascal Piquemal">LinkedIn ↗</a></div></article><article class="slide person" tabindex="0"><div class="ph"><img alt="Portrait of Régis Mortier" height="800" loading="lazy" src="/img/team-rm.webp" width="640"/></div><h3>Régis Mortier</h3><span class="prole" data-en="Founder and President">Founder and President</span><div class="bio"><a aria-label="LinkedIn – Régis Mortier" class="pli" href="https://www.linkedin.com/in/regismortier/" rel="noopener" target="_blank">LinkedIn ↗</a></div></article><article class="slide person" tabindex="0"><div class="ph" role="img" aria-label="Portrait to come">FV</div><h3>Frédéric Van Meer</h3><div class="bio"></div></article></div></div>
 
 
 </section>
@@ -711,6 +710,6 @@ all.forEach(c=>{if(c.querySelector("img"))return;const s=all.find(o=>o!==c&&o.da
   new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
 </script>
-<script>(function(){var g=document.querySelector('.teamgrid');if(!g)return;var a=[].slice.call(g.children);for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}var P=[[1,1],[3,1],[2,3],[1,5],[3,5]];a.forEach(function(e,i){g.appendChild(e);var p=P[i%5],k=Math.floor(i/5)*7;e.style.setProperty('--c',p[0]);e.style.setProperty('--r',p[1]+k);e.style.setProperty('--mc',i%2+1);e.style.setProperty('--mr',i+1)})})();</script>
+<script>(function(){var g=document.querySelector('.teamgrid');if(!g)return;var a=[].slice.call(g.children);for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}var P=[[1,1],[3,1],[2,3],[1,5],[3,5],[2,7]];a.forEach(function(e,i){g.appendChild(e);var p=P[i%6],k=Math.floor(i/6)*9;e.style.setProperty('--c',p[0]);e.style.setProperty('--r',p[1]+k);e.style.setProperty('--mc',i%2+1);e.style.setProperty('--mr',i+1)})})();</script>
 </body>
 </html>
