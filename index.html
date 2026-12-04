@@ -351,7 +351,7 @@ section.joined{border-top:0}
 #beluga{margin-top:clamp(28px,4vw,56px);border-top:1px solid var(--rule);padding-top:22px}
 #beluga h2{font-size:clamp(22px,2.4vw,28px)}
 #beluga p:not(.since){max-width:62ch}
-#beluga .soutien-wrap{display:flex;align-items:center;gap:16px;margin:0 0 18px}#beluga .soutien-wrap img{height:64px;width:auto;display:block;flex:none}#beluga .soutien{font-size:15px;color:var(--mute);margin:0}
+#beluga .soutien-wrap{--g:clamp(28px,4vw,56px);display:flex;align-items:center;gap:16px;margin:0 0 18px}#beluga .soutien-wrap img{height:64px;width:auto;display:block;flex:none}#beluga p.soutien{font-size:15px;color:var(--mute);margin:0;max-width:none;text-align:right;width:calc((100% + var(--g))/2 + 147px)}@media(max-width:760px){#beluga p.soutien{width:147px}}
 #beluga .vids{display:flex;gap:28px;flex-wrap:wrap}
 #beluga .pli{font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}#beluga .pli:hover{border-bottom-color:var(--ink)}
 .duo #myeod{border-top-color:var(--cy)}
@@ -543,7 +543,7 @@ section.joined{border-top:0}
 <p class="since" data-en="From 2018 to 2023, I&amp;amp;C ran the Beluga&nbsp;E&#8209;foil project alongside Frédéric Van Meer.">De 2018 à 2023, aux côtés de Frédéric Van Meer, I&amp;C a mené le projet Beluga&nbsp;E&#8209;foil.</p>
 <h2 data-en="A leisure electric hydrofoil">Un hydrofoil électrique de loisir</h2>
 <p style="margin-top:24px" data-en='Designed and developed with Frédéric Van Meer, &lt;strong style="font-weight:500"&gt;Beluga E-foil&lt;/strong&gt; is a prototype of a leisure electric hydrofoil. A pioneering project, started in a market that has since grown all over the world, it resulted in a working prototype. The complexity of series production and after-sales service did not, however, allow the development to go further.'>Conçu et développé avec Frédéric Van Meer, <strong style="font-weight:500">Beluga E-foil</strong> est un prototype d'hydrofoil électrique de loisir. Projet pionnier, lancé sur un marché qui s'est depuis développé partout dans le monde, il a abouti à un prototype fonctionnel. La complexité d'une mise en production en série et celle du service après-vente n'ont toutefois pas permis d'aller plus loin.</p>
-<div class="soutien-wrap"><img src="img/logo-region-occitanie.png" alt="Région Occitanie / Pyrénées-Méditerranée" width="417" height="422" loading="lazy"><p class="soutien" data-en="With the support of the Occitanie Region.">Avec le soutien de la Région Occitanie.</p></div>
+<div class="soutien-wrap"><p class="soutien" data-en="With the support of the Occitanie Region.">Avec le soutien de la Région Occitanie.</p><img src="img/logo-region-occitanie.png" alt="Région Occitanie / Pyrénées-Méditerranée" width="417" height="422" loading="lazy"></div>
 <div class="vids"><a class="pli" href="https://youtu.be/003GIQCuqxY" target="_blank" rel="noopener" aria-label="Beluga E-foil, Vidéo 1 (YouTube)"><span data-en="Video 1">Vidéo 1</span> ↗</a><a class="pli" href="https://youtu.be/CxOChswdmBI" target="_blank" rel="noopener" aria-label="Beluga E-foil, Vidéo 2 (YouTube)"><span data-en="Video 2">Vidéo 2</span> ↗</a></div>
 </div>
 </div>
