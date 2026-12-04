@@ -334,7 +334,8 @@ section.joined{border-top:0}
 .numband{text-align:left}
 .numband .big{font-size:clamp(40px,6vw,76px);font-weight:300;letter-spacing:-.02em;line-height:1.05;margin:0}
 .numband .sub{font-size:clamp(17px,1.6vw,20px);color:var(--mute);margin:12px 0 0}
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:44px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,56px);margin-top:44px}
+.duo .col>p:not(.since){max-width:62ch}
 .duo .col{border-top:1px solid var(--rule);padding-top:22px}
 .duo .col h2{font-size:clamp(22px,2.4vw,28px)}
 .duo .col{display:flex;flex-direction:column}
