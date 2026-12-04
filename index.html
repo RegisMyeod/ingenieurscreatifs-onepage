@@ -280,6 +280,7 @@ footer p{max-width:none;margin:0 0 6px}
 .fiche p{font-size:16px}
 .fiche .fx{flex:none;font:inherit;font-size:22px;line-height:1;width:44px;height:44px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
 .fiche .fx:hover{border-color:var(--ink)}
+.fiche.vid{width:min(900px,calc(100vw - 32px))}.fiche.vid .vf{position:relative;aspect-ratio:16/9;background:#000}.fiche.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.fiche.vid .vfb{font-size:14px;color:var(--mute);margin:14px 0 0}.fiche.vid .vfb a{color:var(--ink)}
 @media(prefers-reduced-motion:reduce){.card,.cl img,.cl span{transition:none}}
 @media(max-width:1000px){.proj{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.proj{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -544,7 +545,13 @@ section.joined{border-top:0}
 <h2 data-en="A leisure electric hydrofoil">Un hydrofoil électrique de loisir</h2>
 <p style="margin-top:24px" data-en='Designed and developed with Frédéric Van Meer, &lt;strong style="font-weight:500"&gt;Beluga E-foil&lt;/strong&gt; is a prototype of a leisure electric hydrofoil. A pioneering project, started in a market that has since grown all over the world, it resulted in a working prototype. The complexity of series production and after-sales service did not, however, allow the development to go further.'>Conçu et développé avec Frédéric Van Meer, <strong style="font-weight:500">Beluga E-foil</strong> est un prototype d'hydrofoil électrique de loisir. Projet pionnier, lancé sur un marché qui s'est depuis développé partout dans le monde, il a abouti à un prototype fonctionnel. La complexité d'une mise en production en série et celle du service après-vente n'ont toutefois pas permis d'aller plus loin.</p>
 <div class="soutien-wrap"><p class="soutien" data-en="With the support of the Occitanie Region.">Avec le soutien de la Région Occitanie.</p><img src="img/logo-region-occitanie.png" alt="Région Occitanie / Pyrénées-Méditerranée" width="417" height="422" loading="lazy"></div>
-<div class="vids"><a class="pli" href="https://youtu.be/003GIQCuqxY" target="_blank" rel="noopener" aria-label="Beluga E-foil, Vidéo 1 (YouTube)"><span data-en="Video 1">Vidéo 1</span> ↗</a><a class="pli" href="https://youtu.be/CxOChswdmBI" target="_blank" rel="noopener" aria-label="Beluga E-foil, Vidéo 2 (YouTube)"><span data-en="Video 2">Vidéo 2</span> ↗</a></div>
+<div class="vids"><a class="pli" href="https://youtu.be/003GIQCuqxY" data-yt="003GIQCuqxY" target="_blank" rel="noopener" aria-label="Beluga E-foil, Vidéo 1 (YouTube)"><span data-en="Video 1">Vidéo 1</span> ↗</a><a class="pli" href="https://youtu.be/CxOChswdmBI" data-yt="CxOChswdmBI" target="_blank" rel="noopener" aria-label="Beluga E-foil, Vidéo 2 (YouTube)"><span data-en="Video 2">Vidéo 2</span> ↗</a></div>
+<dialog class="fiche vid" id="beluga-video" aria-labelledby="beluga-video-t">
+<div class="fh"><div><h3 id="beluga-video-t">Beluga E-foil</h3><p class="fc"></p></div><button type="button" class="fx" aria-label="Fermer" data-label-en="Close">×</button></div>
+<div class="vf"></div>
+<p class="vfb"><a href="https://youtu.be/003GIQCuqxY" target="_blank" rel="noopener" data-en="Open on YouTube">Ouvrir sur YouTube</a> ↗</p>
+</dialog>
+<script>/* vidéos Beluga : fenêtre pop-up, YouTube chargé seulement au clic */(function(){var d=document.getElementById('beluga-video');if(!d||!d.showModal)return;var f=d.querySelector('.vf'),t=d.querySelector('.fc'),l=d.querySelector('.vfb a');document.querySelectorAll('#beluga .vids a[data-yt]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var id=a.dataset.yt;t.textContent=a.querySelector('span').textContent;l.href='https://youtu.be/'+id;f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="Beluga E-foil" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';d.showModal();});});function stop(){f.innerHTML='';}d.addEventListener('close',stop);d.querySelector('.fx').addEventListener('click',function(){d.close()});d.addEventListener('click',function(e){if(e.target===d)d.close()});})();</script>
 </div>
 </div>
 </div>
