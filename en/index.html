@@ -349,9 +349,9 @@ section.joined{border-top:0}
 .duo .brandrow .more{margin-top:0}
 .duo .brandrow .sa{display:block;height:64px;width:auto}
 .duo .brandrow .salink{display:block;line-height:0;text-decoration:none}
-#beluga{margin-top:clamp(28px,4vw,56px);border-top:1px solid var(--rule);padding-top:22px}
-#beluga h2{font-size:clamp(22px,2.4vw,28px)}
-#beluga p:not(.since){max-width:62ch}
+#beluga,#argos{margin-top:clamp(28px,4vw,56px);border-top:1px solid var(--rule);padding-top:22px}
+#beluga h2,#argos h2{font-size:clamp(22px,2.4vw,28px)}
+#beluga p:not(.since),#argos p:not(.since){max-width:62ch}
 #beluga .soutien-wrap{--g:clamp(28px,4vw,56px);display:flex;align-items:center;gap:16px;margin:0 0 18px}#beluga .soutien-wrap img{height:64px;width:auto;display:block;flex:none}#beluga p.soutien{font-size:15px;color:var(--mute);margin:0;max-width:none;text-align:right;width:calc((100% + var(--g))/2 + 147px)}@media(max-width:760px){#beluga p.soutien{width:147px}}
 #beluga .vids{display:flex;gap:28px;flex-wrap:wrap}
 #beluga .pli{font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}#beluga .pli:hover{border-bottom-color:var(--ink)}
@@ -551,6 +551,13 @@ section.joined{border-top:0}
 <p class="vfb"><a href="https://youtu.be/003GIQCuqxY" target="_blank" rel="noopener">Open on YouTube</a> ↗</p>
 </dialog>
 <script>/* vidéos Beluga : fenêtre pop-up, YouTube chargé seulement au clic */(function(){var d=document.getElementById('beluga-video');if(!d||!d.showModal)return;var f=d.querySelector('.vf'),t=d.querySelector('.fc'),l=d.querySelector('.vfb a');document.querySelectorAll('#beluga .vids a[data-yt]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var id=a.dataset.yt;t.textContent=a.querySelector('span').textContent;l.href='https://youtu.be/'+id;f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="Beluga E-foil" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';d.showModal();});});function stop(){f.innerHTML='';}d.addEventListener('close',stop);d.querySelector('.fx').addEventListener('click',function(){d.close()});d.addEventListener('click',function(e){if(e.target===d)d.close()});})();</script>
+</div>
+<div id="argos">
+<p class="since" data-en="2013-2014, ARGOS Challenge (TotalEnergies and ANR)">2013-2014, ARGOS Challenge (TotalEnergies and ANR)</p>
+<h2 data-en="MAVOG Flying inspection robotic platform">MAVOG Flying inspection robotic platform</h2>
+<p data-en="Launched in late 2013 by Total (now TotalEnergies) and run by the ANR, ARGOS (Autonomous Robot for Gas and Oil Sites) aimed to bring out the first autonomous inspection robot for oil and gas production sites, onshore and offshore, to make operators safer on isolated sites. Out of 31 international proposals, five teams were selected in 2014 and competed for nearly three years. The Austrian-German team Argonauts won the final in 2017." style="margin-top:24px">Launched in late 2013 by Total (now TotalEnergies) and run by the ANR, ARGOS (Autonomous Robot for Gas and Oil Sites) aimed to bring out the first autonomous inspection robot for oil and gas production sites, onshore and offshore, to make operators safer on isolated sites. Out of 31 international proposals, five teams were selected in 2014 and competed for nearly three years. The Austrian-German team Argonauts won the final in 2017.</p>
+<p data-en="The European consortium MAVOG (Mobile Aerial Vehicle for Oil &amp;amp; Gas), led by Régis Mortier, proposed a flying platform for inspecting and monitoring facilities, with partners including the CEA, Silkan and Skybotix. Among the 31 teams, it was the only one to propose flying robotics.">The European consortium MAVOG (Mobile Aerial Vehicle for Oil &amp; Gas), led by Régis Mortier, proposed a flying platform for inspecting and monitoring facilities, with partners including the CEA, Silkan and Skybotix. Among the 31 teams, it was the only one to propose flying robotics.</p>
+<p data-en="The proposal was not selected by the ANR, but it was cited at the time as a relevant, promising and highly innovative lead. As early as 2013, it foreshadowed the flying inspection means now becoming widespread.">The proposal was not selected by the ANR, but it was cited at the time as a relevant, promising and highly innovative lead. As early as 2013, it foreshadowed the flying inspection means now becoming widespread.</p>
 </div>
 </div>
 </div>
