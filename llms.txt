@@ -11,7 +11,24 @@ Contact: contact@ingenieurscreatifs.com
 
 ## Flagship projects (as listed on the site)
 
-TotalEnergies Gran Morgu (Client Rep, Suriname); Angola Exploration (ROV Engineer, Congo); Moho (Survey Expert, Congo); Kaombo (Survey Lead, Angola); Corporate (Drone & VI Lead, France, United States); LBL & visual positioning (Startup Advisor, France); N'Kossa (RSES-D, Congo); Yunlin (Lead Survey, Taiwan); TPC2 (Lead Survey, Taiwan); Begonia & GirFlow (Client Rep, Angola); Trion (Survey Experts + Client Rep, Monaco and Mexico); Mozambique LNG (Client Rep, Mozambique).
+TotalEnergies Gran Morgu (Client Rep, Suriname); Congo Exploration (ROV Engineer, Congo); Moho (Survey Expert, Congo); Kaombo (Survey Lead, Angola); Corporate (Drone & VI Lead, France, United States); LBL & visual positioning (Startup Advisor, France); N'Kossa (RSES-D, Congo); Yunlin (Lead Survey, Taiwan); TPC2 (Lead Survey, Taiwan); Begonia & GirFlow (Client Rep, Angola); Trion (Survey Experts + Client Rep, Monaco and Mexico); Mozambique LNG (Client Rep, Mozambique); Karish FPSO (Mobile Mapping Specialist for Cybernetix, Singapore); Mobile Mapping tools assessment (Reality Capture Expert for TotalEnergies, La Mède, France).
+
+## Capabilities (operational team and MyEOD expert network)
+
+- Survey & positioning: DGNSS, RTK, USBL, LBL, INS, rig moves, metrology, subsea metrology, dimensional control, as-built, survey Party Chief, calibrations, acquisition.
+- Geophysics & geotechnics: MBES, side scan sonar, SBP (sub-bottom profiler), magnetometry, UXO, 2D/3D/UHR seismic, CPT, vibrocoring, route surveys, site surveys.
+- Offshore wind, fixed and floating: monopiles, transition pieces, jackets, substations, floating wind, HV commissioning.
+- Transport & installation: heavy lift, sea-fastening, load-out, risers, umbilicals, flexibles, spools, jumpers, moorings, installation analysis.
+- Subsea cables: laying, burial, repair, export cables, inter-array cables, fibre optic, cable routes, landfalls.
+- ROV, robotics & diving: WROV, AUV, IMCA ROV audits, subsea robotics, diving, IRM.
+- Inspection & certification: Marine Warranty Survey, NDT, lifting equipment, pressure testing, class surveys.
+- HSE: NEBOSH, IOSH, permit to work, HAZID / HAZOP, H2S, SIMOPS, emergency response, risk assessment, safety culture.
+- Project management & operations: EPCI, package management, planning, budgets, contracts, interfaces, subcontractor follow-up, reporting, QA/QC, marine superintendent, dynamic positioning, dry dock, new builds, conversions.
+- GIS, data & digital: ArcGIS, QGIS, FME, geodesy, spatial databases, Python, Power BI, data management, data lake, dashboards, digital twin, AI.
+- Visual Intelligence: drone, handheld lidar, photogrammetry, point cloud, 3D model, orthophoto, digital surface model, 360° virtual tour, comparison between two dates, time-lapse, fixed cameras (CCTV), multispectral sensors (thermal, infrared), robots, collaborative platform, live streaming, AI analytics (person and vehicle detection, PPE, anonymisation), augmented and virtual reality.
+- BRiDGE: creation, review, cross-document consistency, QA & QC, methods and lessons learned, project memory, memory querying, knowledge base, Survey Modules, Data Lake, Data Management, operation.
+- Software: EIVA NaviPac, QINSy, Starfix, Hypack, AutoCAD, OrcaFlex, SolidWorks.
+- Certifications: BOSIET, HUET, CA-EBS, GWO, OGUK, RSES-D, STCW, NMA (ENG1 equivalent).
 
 ## Related
 
